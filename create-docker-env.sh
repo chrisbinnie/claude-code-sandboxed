@@ -4,9 +4,16 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Additional term under GPLv3 section 7(b): see README.md
 
-# Install docker.io and the acl package on Debian derivatives
+# See the README to install the CE version of Docker Engine
+# Docker CE 28 or newer must already be installed
+V=$(docker version --format '{{.Server.Version}}')
+if [[ ${V%%.*} -lt 28 ]]; then
+    echo "Docker 28 or newer is needed for the isolated network. Found: $V"
+    exit 1
+fi
 
-apt install -y docker.io acl
+# Install the acl package on Debian derivatives
+apt install -y acl
 
 if [[ -e /etc/docker/daemon.json && ! -e /etc/docker/daemon.json.bak ]]; then
     cp /etc/docker/daemon.json /etc/docker/daemon.json.bak
