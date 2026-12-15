@@ -36,6 +36,14 @@ Use a new workspace and a new second token volume per project.
 - Try writing outside workspace directory. It shouldn't work at all. New files in workspace directory will have 101000 ownership or similar (anything non-root is fine). 
 - Enjoy a truly portable way of keeping control of your AI agents.
 
+# Post-initial set up usage
+
+- Start the Squid container (if it's not already running - it's set to run until stopped).
+- Run the network connect command again:
+$ docker network connect claude-int proxy  
+- Start the claude-cli container.
+- The three steps above are easy to script. 
+
 ## Author
 
 Designed and created by Chris Binnie: www.chrisbinnie.com  
