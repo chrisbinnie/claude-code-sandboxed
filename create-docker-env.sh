@@ -2,7 +2,9 @@
 
 apt install -y docker.io acl
 
-cp /etc/docker/daemon.json /etc/docker/daemon.json.bak
+if [[ -e /etc/docker/daemon.json && ! -e /etc/docker/daemon.json.bak ]]; then
+    cp /etc/docker/daemon.json /etc/docker/daemon.json.bak
+fi
 
 # Set up user namespaces
 
