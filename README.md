@@ -52,4 +52,4 @@ AI Security game by Chris Binnie: www.getjailbroken.com
 
 ## Attribution
 
-Include a note saying: "Created by Chris Binnie  - chrisbinnie.com" if you share this design or code. Thanks! 
+Please include a note saying: "Concept by Chris Binnie  - chrisbinnie.com" or similar if you share this design or code. Thanks! 
