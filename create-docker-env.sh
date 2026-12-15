@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # Install docker.io and the ack package on Debian derivatives
 
 apt install -y docker.io acl
