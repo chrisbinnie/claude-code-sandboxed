@@ -1,6 +1,6 @@
 # Debian derivatives
 
-apt install squid - y
+apt install squid -y
 
 systemctl disable --now squid
 
