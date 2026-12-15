@@ -8,7 +8,7 @@ My simple design uses two containers, one for Squid and one for the Claude Code 
 
 ## Networking 
 
-Squid ACLs stops errant agent network access.
+Squid ACLs stop errant agent network access.
 
 ## System
 
@@ -45,7 +45,7 @@ And, keep secrets out of the workspace directory to stop a nefarious Anthropic k
 ## How to use
 
 - Clone this repository first.
-- Create a workspace directory outside of root's home directory, mine is /home/chris/claude-projects/sandbox-tests, as your non-root user.
+- Create a workspace directory outside of root's home directory, mine is /home/chris/claude-projects/sandbox-tests, as your non-root user. Edit the path in the two files mentioned to reflect this. 
 - Chmod Bash scripts with +x where needed. 
 - Run install-squid.sh with squid.conf in current directory.
 - Run create-docker-env.sh. Pull again or rebuild Docker images present prior to running this, old images will now be invisible. You have been warned!
