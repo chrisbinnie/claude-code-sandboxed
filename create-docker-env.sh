@@ -4,6 +4,8 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # Additional term under GPLv3 section 7(b): see README.md
 
+# Run as root to get expected results 
+
 # See the README to install the CE version of Docker Engine
 # Docker CE 28 or newer must already be installed
 V=$(docker version --format '{{.Server.Version}}')
