@@ -18,7 +18,7 @@ Disk access is limited to just one workspace directory (adjust the full "sandbox
 
 Second volume saves Claude login token away from workspace directory. Claude can still see this volume but it offers better separation. 
 
-## Maintenance
+## Maintenance and risk
 
 Keep your machine patched to avoid kernel bugs causing container escapes.
 
@@ -27,6 +27,8 @@ Keep workspace directory content in git as agents may mess it up.
 Clear the second, token volume and monitor it occasionally.  
 
 Use a new workspace and a new second token volume per project.
+
+Risk averse? Be sure to check and delete any hooks or malicious scripts before starting the Claude app container each time, from the workspace directory and the second volume. 
 
 ## How to use
 
