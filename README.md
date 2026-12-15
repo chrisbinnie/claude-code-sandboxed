@@ -16,25 +16,25 @@ Second volume saves Claude login token away from working directory.
 
 Keep your machine patched to avoid kernel bugs causing container escapes.
 
-Keep workspace directory content in git as Claude has mess it up.
+Keep workspace directory content in git as agents may mess it up.
 
 Sometimes clear token volume and monitor it. 
 
 ## How to use
 
-o Clone repo.
-o Chmod Bash with +x where needed.
-o Run install-squid.sh with squid.conf in current directory. 
-o Run start-squid.sh.
-o Run create-docker-env.sh. Repull or rebuild d Docker images prior to running this, old images will be invisible.
+o Clone repo.  
+o Chmod Bash with +x where needed.  
+o Run install-squid.sh with squid.conf in current directory.  
+o Run start-squid.sh.  
+o Run create-docker-env.sh. Repull or rebuild d Docker images prior to running this, old images will be invisible.  
 o Type cd claude-cli/ and run start-claude-cli.sh to build image and start Claude app.
-o Answer "Yes, trust this folder" for /workspace directory and choose dark mode etc. Log in to Anthropic by copying code etc in the usual way.
-o Prove network access is limited to ACLs by running test-squid.sh, read comments.
-o Try writing outside working directory.
+o Answer "Yes, trust this folder" for /workspace directory and choose dark mode etc. Log in to Anthropic by copying code etc in the usual way.  
+o Prove network access is limited to ACLs by running test-squid.sh, read comments.  
+o Try writing outside working directory.  
 o Enjoy full control of your AI agents. 
 
 ## Author
 
-Designed and created by Chris Binnie: 1488704+chrisbinnie@users.noreply.github.com
+Designed and created by Chris Binnie: 1488704+chrisbinnie@users.noreply.github.com  
 
 AI Security game by Chris Binnie: www.getjailbroken.com
