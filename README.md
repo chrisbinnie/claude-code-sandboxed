@@ -35,7 +35,7 @@ And, keep secrets out of the workspace directory to stop a nefarious Anthropic k
 ## How to use
 
 - Clone this repository first.
-- Create a workspace directory outside of root's home directory, mine is /home/chris/claude-projects/sandbox-tests.
+- Create a workspace directory outside of root's home directory, mine is /home/chris/claude-projects/sandbox-tests, as your non-root user.
 - Chmod Bash scripts with +x where needed. 
 - Run install-squid.sh with squid.conf in current directory.
 - Run create-docker-env.sh. Pull again or rebuild Docker images present prior to running this, old images will now be invisible. You have been warned!
