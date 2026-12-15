@@ -1,4 +1,4 @@
-# Install docker.io and the lack package on Debian derivatives
+# Install docker.io and the ack package on Debian derivatives
 
 apt install -y docker.io acl
 
