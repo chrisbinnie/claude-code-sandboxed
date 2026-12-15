@@ -20,7 +20,7 @@ Second volume saves Claude login token away from workspace directory. Claude can
 
 ## Prerequisites
 
-Install Docker v28+ before proceeding with the instructions.
+Install Docker Engine v28+ before proceeding with the instructions.
 
 Docker v28 or newer is needed for the isolated network functionality. This is an important security feature to stop Claude accessing network services on the host.  
 
