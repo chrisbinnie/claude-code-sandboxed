@@ -29,7 +29,7 @@ systemctl restart docker
 
 grep dockremap /etc/subuid
 
-# Set ACL on working directory - change workspace directory path three times in repo (inc.twice below) where needed
+# Set ACL on working directory - change workspace directory path three times in repo (inc. twice below) where needed
 
 setfacl -R -m u:101000:rwX -m d:u:101000:rwX /home/chris/claude-projects/sandbox-tests
 
