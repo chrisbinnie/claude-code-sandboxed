@@ -59,7 +59,7 @@ $ docker network connect claude-int proxy
 
 Docker v28 or newer is needed for the isolated network functionality. This is an important security feature to stop Claude accessing network services on the host.  
 
-The fix is not to use the docker.io package, but instead try the CE version or build the source etc, e g. https://docs.docker.com/engine/install/debian.
+The fix is to avoid the docker.io package, instead try the CE version or build from source etc, e g. https://docs.docker.com/engine/install/debian. If you really must, you can disable that feature when creating the Docker network. It's not recommended though. 
 
 ## Author
 
