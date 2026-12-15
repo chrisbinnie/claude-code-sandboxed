@@ -10,7 +10,7 @@ User namespaces in Docker limit container escape to non-root. Multiple kernel-le
 
 Disk access is limited to one workspace directory (adjust in two places in repo). 
 
-Second volume saves Claude login token away from workspace directory. Claude can see this still though.
+Second volume saves Claude login token away from workspace directory. Claude can still see this volume but it offers better separation. 
 
 ## Maintenance
 
