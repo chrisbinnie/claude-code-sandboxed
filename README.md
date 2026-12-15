@@ -18,7 +18,7 @@ Keep your machine patched to avoid kernel bugs causing container escapes.
 
 Keep workspace directory content in git as agents may mess it up.
 
-Sometimes clear token volume and monitor it.  
+Clear the second, token volume and monitor it occasionally.  
 
 Use a new workspace and a new second token volume per project.
 
