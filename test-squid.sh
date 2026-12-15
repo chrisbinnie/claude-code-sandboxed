@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # Proxy off gives Network unreachable or a timeout 
 
 docker run --rm --network claude-int claude-cli \
