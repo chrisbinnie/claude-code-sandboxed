@@ -30,6 +30,8 @@ Use a new workspace and a new second token volume per project.
 
 Risk averse? Be sure to check and delete any hooks or malicious scripts before starting the Claude app container each time, from the workspace directory and the second volume. 
 
+And, keep secrets out of the workspace directory to stop a nefarious Anthropic key uploading data to another Claude account.
+
 ## How to use
 
 - Clone this repository first.
