@@ -1,3 +1,5 @@
+#!/bin/bash
+
 #### Run as root & ensure “squid.conf” file is in the local directory at start-up time
 
 docker network create --internal \
