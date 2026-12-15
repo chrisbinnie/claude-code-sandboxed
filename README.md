@@ -8,7 +8,7 @@ Squid ACLs stops errant agent network access.
 
 User namespaces in Docker limit container escape to non-root. Multiple kernel-level security options boost runtime protection. 
 
-Disk access is limited to one workspace directory (adjust in two places in repo). 
+Disk access is limited to one workspace directory (adjust full "sandbox-tests/" path in two places in this repo: claude-cli/start-claude-cli.sh and ). 
 
 Second volume saves Claude login token away from workspace directory. Claude can still see this volume but it offers better separation. 
 
