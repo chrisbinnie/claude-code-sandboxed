@@ -1,3 +1,5 @@
+#!/bin/bash
+
 #### Copy the Dockerfile into your current directory, run as root
 
 # Build the custom container image
