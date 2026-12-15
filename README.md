@@ -35,8 +35,8 @@ Risk averse? Be sure to check and delete any hooks or malicious scripts before s
 - Clone this repository first.
 - Chmod Bash scripts with +x where needed. 
 - Run install-squid.sh with squid.conf in current directory.
-- Run start-squid.sh.
 - Run create-docker-env.sh. Pull again or rebuild Docker images present prior to running this, old images will now be invisible. You have been warned!
+- Run start-squid.sh.
 - Type "cd claude-cli/" and run start-claude-cli.sh to build the custom image and start the Claude app container. The Dockerfile needs to be in the current directory. 
 - Log in to Anthropic by copying the login code etc in the usual way.
 - Answer "Yes, trust this folder" for the "workspace/" directory and choose dark mode etc.
