@@ -28,10 +28,11 @@ Use a new workspace and a new second token volume per project.
 - Chmod Bash with +x where needed. 
 - Run install-squid.sh with squid.conf in current directory.
 - Run start-squid.sh.
-- Run create-docker-env.sh. Repull or rebuild d Docker images prior to running this, old images will be invisible. 
-- Type cd claude-cli/ and run start-claude-cli.sh to build image and start Claude app. 
-- Answer "Yes, trust this folder" for /workspace directory and choose dark mode etc. Log in to Anthropic by copying code etc in the usual way.
-- Prove network access is limited to ACLs by running test-squid.sh, read comments. 
+- Run create-docker-env.sh. Pull again or rebuild Docker images present prior to running this, old images will now be invisible. You have been warned!
+- Type "cd claude-cli/" and run start-claude-cli.sh to build the custom image and start the Claude app container. 
+- Log in to Anthropic by copying the login code etc in the usual way.
+- Answer "Yes, trust this folder" for the "workspace/" directory and choose dark mode etc.
+- Prove network access is limited to ACLs by running test-squid.sh, read the comments. 
 - Try writing outside workspace directory. It shouldn't work at all. New files in workspace directory will have 101000 ownership or similar (anything non-root is fine). 
 - Enjoy a truly portable way of keeping full control of your AI agents.
 
