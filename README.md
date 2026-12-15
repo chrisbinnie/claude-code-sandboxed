@@ -40,3 +40,7 @@ o Enjoy full control of your AI agents.
 Designed and created by Chris Binnie: www.chrisbinnie.com  
 
 AI Security game by Chris Binnie: www.getjailbroken.com
+
+## Attribution
+
+Include a note saying "Created by Chris Binnie  - chrisbinnie.com" if you share this design or code. Thanks! 
