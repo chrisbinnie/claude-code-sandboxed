@@ -53,7 +53,13 @@ And, keep secrets out of the workspace directory to stop a nefarious Anthropic k
 - Run the network connect command again:  
 $ docker network connect claude-int proxy  
 - Start the claude-cli container.
-- The three steps above are easy to script. 
+- The three steps above are easy to script.
+
+## Prerequisites
+
+Docker v28 or newer is needed for the isolated network functionality. This is an important security feature to stop Claude accessing network services on the host.  
+
+The fix is not to use the docker.io package, but instead try the CE version or build the source etc, e g. https://docs.docker.com/engine/install/debian.
 
 ## Author
 
