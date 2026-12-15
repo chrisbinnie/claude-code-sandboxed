@@ -24,16 +24,16 @@ Use a new workspace and a new second token volume per project.
 
 ## How to use
 
-o Clone repo.  
-o Chmod Bash with +x where needed.  
-o Run install-squid.sh with squid.conf in current directory.  
-o Run start-squid.sh.  
-o Run create-docker-env.sh. Repull or rebuild d Docker images prior to running this, old images will be invisible.  
-o Type cd claude-cli/ and run start-claude-cli.sh to build image and start Claude app.
-o Answer "Yes, trust this folder" for /workspace directory and choose dark mode etc. Log in to Anthropic by copying code etc in the usual way.  
-o Prove network access is limited to ACLs by running test-squid.sh, read comments.  
-o Try writing outside working directory.  
-o Enjoy full control of your AI agents. 
+o Clone repo.    
+o Chmod Bash with +x where needed.    
+o Run install-squid.sh with squid.conf in current directory.    
+o Run start-squid.sh.    
+o Run create-docker-env.sh. Repull or rebuild d Docker images prior to running this, old images will be invisible.    
+o Type cd claude-cli/ and run start-claude-cli.sh to build image and start Claude app.    
+o Answer "Yes, trust this folder" for /workspace directory and choose dark mode etc. Log in to Anthropic by copying code etc in the usual way.    
+o Prove network access is limited to ACLs by running test-squid.sh, read comments.    
+o Try writing outside working directory.    
+o Enjoy full control of your AI agents.   
 
 ## Author
 
