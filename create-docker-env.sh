@@ -1,0 +1,17 @@
+# Install docker.io on Debian derivatives
+
+apt install docker.io
+
+# Set up user namespaces
+
+echo '{"userns-remap": "default"}' | sudo tee /etc/docker/daemon.json
+
+systemctl restart docker
+
+grep dockremap /etc/subuid
+
+# Set ACL on working directory - change directory throughout repo where needed
+
+setfacl -R -m u:101000:rwX -m d:u:101000:rwX /home/chris/claude-projects/sandbox-tests
+
+getfacl /home/chris/claude-projects/sandbox-tests
