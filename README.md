@@ -8,9 +8,9 @@ Squid ACLs stops errant agent network access.
 
 User namespaces in Docker limit container escape to non-root. Multiple kernel-level security options boost runtime protection. 
 
-Disk access is limited to one working directory (adjust in two places in repo). 
+Disk access is limited to one workspace directory (adjust in two places in repo). 
 
-Second volume saves Claude login token away from working directory.
+Second volume saves Claude login token away from workspace directory. Claude can see this still though.
 
 ## Maintenance
 
@@ -18,7 +18,9 @@ Keep your machine patched to avoid kernel bugs causing container escapes.
 
 Keep workspace directory content in git as agents may mess it up.
 
-Sometimes clear token volume and monitor it. 
+Sometimes clear token volume and monitor it.  
+
+Use a new workspace and a new second token volume per project.
 
 ## How to use
 
@@ -35,6 +37,6 @@ o Enjoy full control of your AI agents.
 
 ## Author
 
-Designed and created by Chris Binnie: 1488704+chrisbinnie@users.noreply.github.com  
+Designed and created by Chris Binnie: www.chrisbinnie.com  
 
 AI Security game by Chris Binnie: www.getjailbroken.com
