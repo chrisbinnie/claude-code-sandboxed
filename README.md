@@ -1,4 +1,10 @@
-# Claude AI agents with full guardrails
+# Effective guardrails for Claude AI agents
+
+Worried about an agent taking data off a laptop or server that it was not welcome to? You probably should be.  
+
+By using a Squid proxy to protect the networking and some hardened Docker configuration wrapped around the Claude Code CLI to protect file access, you can maintain much more control. 
+
+My simple design uses two containers, one for Squid and one for the Claude Code app. Reuse the same approach for other Linux CLI-based apps. 
 
 ## Networking 
 
