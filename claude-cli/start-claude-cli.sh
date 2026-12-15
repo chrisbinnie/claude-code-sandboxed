@@ -1,10 +1,10 @@
 #### Copy the Dockerfile into your current directory, run as root
 
 # Build the custom container image
-$ docker build -t claude-cli .
+docker build -t claude-cli .
 
 #### Run the restricted container
-$ docker run -it --rm --network claude-int \
+docker run -it --rm --network claude-int \
 --cap-drop ALL --security-opt no-new-privileges \
 --read-only --tmpfs /tmp:rw,nosuid,size=500m \
 --pids-limit 600 --memory 4g --memory-swap 4g --cpus 2 \
