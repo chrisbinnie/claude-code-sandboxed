@@ -24,7 +24,7 @@ Install Docker Engine v28+ before proceeding with the instructions.
 
 Docker v28 or newer is needed for the isolated network functionality. This is an important security feature to stop Claude accessing network services on the host.  
 
-The fix is to use the community edition version of Docker or build it from source etc (not the docker.io version in the package managers), e.g. https://docs.docker.com/engine/install/debian.  
+The fix is to use the Community Edition version of Docker or build it from source etc (not the docker.io version in the package managers), e.g. https://docs.docker.com/engine/install/debian.  
 
 If you really must, you can disable that feature when creating the Docker network. It's not recommended though. 
 
