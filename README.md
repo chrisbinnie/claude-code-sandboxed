@@ -1,4 +1,4 @@
-# Run Claude Code CLI AI agents with full guardrails
+# Claude AI agents with full guardrails
 
 ## Networking 
 
