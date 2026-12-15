@@ -12,6 +12,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 && rm -rf /var/lib/apt/lists/* \
 && useradd -m -u 1000 agent
 
+RUN git config --system --add safe.directory /workspace
+
 USER agent
 
 WORKDIR /workspace
