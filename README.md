@@ -24,8 +24,8 @@ Use a new workspace and a new second token volume per project.
 
 ## How to use
 
-- Clone repo.
-- Chmod Bash with +x where needed. 
+- Clone this repo first.
+- Chmod Bash scripts with +x where needed. 
 - Run install-squid.sh with squid.conf in current directory.
 - Run start-squid.sh.
 - Run create-docker-env.sh. Pull again or rebuild Docker images present prior to running this, old images will now be invisible. You have been warned!
