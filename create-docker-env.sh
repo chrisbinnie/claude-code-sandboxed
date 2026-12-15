@@ -1,6 +1,8 @@
-# Install docker.io on Debian derivatives
+# Install docker.io and the lack package on Debian derivatives
 
-apt install docker.io -y
+apt install -y docker.io acl
+
+cp /etc/docker/daemon.json /etc/docker/daemon.json.bak
 
 # Set up user namespaces
 
