@@ -63,5 +63,7 @@ AI Security game by Chris Binnie: www.getjailbroken.com
 
 ## Attribution
 
-Copyright (C) 2026 Chris Binnie. Licensed under the GNU GPL v3. Additional term under section 7(b): copies and modified versions must preserve this author attribution:
+Copyright (C) 2026 Chris Binnie. Licensed under the GNU GPL v3.  
+
+Additional term under section 7(b): copies and modified versions must preserve this author attribution:
 "Concept by Chris Binnie - chrisbinnie.com"
