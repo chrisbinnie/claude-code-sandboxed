@@ -1,3 +1,5 @@
+#!/bin/bash
+
 # Debian derivatives
 
 apt install squid -y
