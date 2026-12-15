@@ -6,9 +6,9 @@ Squid ACLs stops errant agent network access.
 
 ## System
 
-User namespaces in Docker limit container escape to non-root. Multiple kernel-level security options boost runtime protection. 
+User namespaces in Docker limit any container escapes to non-root on the host machine. Multiple kernel-level security options also boost runtime protection. 
 
-Disk access is limited to just one workspace directory (adjust the full "sandbox-tests/" path in three places in this repo to suit your home directory path. The two scripts to tweak are: once in claude-cli/start-claude-cli.sh and twice in create-docker-env.sh).  
+Disk access is limited to just one workspace directory (adjust the full "sandbox-tests/" path in three places in this repository to suit your home directory path. The two scripts to tweak are: once in claude-cli/start-claude-cli.sh and twice in create-docker-env.sh).  
 
 Second volume saves Claude login token away from workspace directory. Claude can still see this volume but it offers better separation. 
 
@@ -24,7 +24,7 @@ Use a new workspace and a new second token volume per project.
 
 ## How to use
 
-- Clone this repo first.
+- Clone this repository first.
 - Chmod Bash scripts with +x where needed. 
 - Run install-squid.sh with squid.conf in current directory.
 - Run start-squid.sh.
@@ -34,7 +34,7 @@ Use a new workspace and a new second token volume per project.
 - Answer "Yes, trust this folder" for the "workspace/" directory and choose dark mode etc.
 - Prove network access is limited to ACLs by running test-squid.sh, read the comments. 
 - Try writing outside workspace directory. It shouldn't work at all. New files in workspace directory will have 101000 ownership or similar (anything non-root is fine). 
-- Enjoy a truly portable way of keeping full control of your AI agents.
+- Enjoy a truly portable way of keeping control of your AI agents.
 
 ## Author
 
@@ -44,4 +44,4 @@ AI Security game by Chris Binnie: www.getjailbroken.com
 
 ## Attribution
 
-Include a note saying "Created by Chris Binnie  - chrisbinnie.com" if you share this design or code. Thanks! 
+Include a note saying: "Created by Chris Binnie  - chrisbinnie.com" if you share this design or code. Thanks! 
