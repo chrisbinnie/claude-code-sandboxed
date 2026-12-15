@@ -1,5 +1,4 @@
-#### Run as root & ensure “squid.conf” file is in the local
-directory at start-up time
+#### Run as root & ensure “squid.conf” file is in the local directory at start-up time
 
 docker network create --internal \
   -o com.docker.network.bridge.gateway_mode_ipv4=isolated claude-int
