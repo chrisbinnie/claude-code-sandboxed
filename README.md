@@ -47,7 +47,7 @@ Risk averse? Be sure to check and delete any hooks or malicious scripts before s
 ## Post-initial set up usage
 
 - Start the Squid container (if it's not already running - it's set to run until stopped).
-- Run the network connect command again:
+- Run the network connect command again:  
 $ docker network connect claude-int proxy  
 - Start the claude-cli container.
 - The three steps above are easy to script. 
