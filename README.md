@@ -80,4 +80,6 @@ AI Security game by Chris Binnie: www.getjailbroken.com
 Copyright (C) 2026 Chris Binnie. Licensed under the GNU GPL v3.  
 
 Additional term under section 7(b): copies and modified versions must preserve this author attribution:
-"Concept by Chris Binnie - chrisbinnie.com"
+"Concept by Chris Binnie - chrisbinnie.com"  
+
+This repository is not endorsed or affiliated with Anthropic in any way. 
