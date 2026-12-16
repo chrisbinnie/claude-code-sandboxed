@@ -34,7 +34,7 @@ If you really must, you can disable that feature when creating the Docker networ
 
 Separately, if Claude can't write to the "/workspace" directory, run "grep dockremap /etc/subuid". If the first number isn't 100000, see the comment in create-docker-env.sh.
 
-## Maintenance and risk
+## Maintenance and mitigating risk
 
 Keep your machine patched to avoid kernel bugs causing container escapes.
 
@@ -50,7 +50,9 @@ And, keep secrets out of the workspace directory to stop a nefarious Anthropic k
 
 Also, the auto-update for Claude is off and Docker caches the build. Run this command occasionally:  
 
-$ docker build --no-cache -t claude-cli .
+$ docker build --no-cache -t claude-cli .  
+
+Finally, if you have customised your Docker "daemon.json" file, the simple script tries to make a backup, but make one yourself before running it too.
 
 ## How to use
 
