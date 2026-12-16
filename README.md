@@ -8,7 +8,7 @@ My simple design uses two containers, one for Squid and one for the Claude Code 
 
 Five minutes is all it takes to set up. An Ubuntu 26.04 version is provided, a handful of minor tweaks should be all you need for other distributions.  
 
-Just install one of the latest Docker CE versions and run a few scripts to get started. 
+Just install one of the latest Docker CE versions and run a few, very short scripts to get started. 
 
 ## Networking 
 
