@@ -48,6 +48,10 @@ Risk averse? Be sure to check and delete any hooks or malicious scripts before s
 
 And, keep secrets out of the workspace directory to stop a nefarious Anthropic key uploading data to another Claude account.
 
+Also, the auto-update for Claude is off and Docker caches the build. Run this command occasionally:  
+
+$ docker build --no-cache -t claude-cli .
+
 ## How to use
 
 - Clone this repository first.
