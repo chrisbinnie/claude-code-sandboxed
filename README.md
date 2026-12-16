@@ -48,9 +48,9 @@ Risk averse? Be sure to check and delete any hooks or malicious scripts before s
 
 And, keep secrets out of the workspace directory to stop a nefarious Anthropic key uploading data to another Claude account.
 
-Also, the auto-update for Claude is off and Docker caches the build. Run this command occasionally:  
+Also, the auto-update for Claude is off and Docker caches the build. Run this command occasionally, from the top directory of this repository, then start the Claude container again to use the new version:  
 
-$ docker build --no-cache -t claude-cli .  
+$ docker build --no-cache -t claude-cli claude-cli/  
 
 Finally, if you have customised your Docker "daemon.json" file, the simple script tries to make a backup, but make one yourself before running it too.
 
