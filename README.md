@@ -8,6 +8,8 @@ My simple design uses two containers, one for Squid and one for the Claude Code 
 
 Five minutes is all it takes to set up. A Debian and Ubuntu version is provided, a handful of minor tweaks should be all you need for other distributions.  
 
+Just install one of the latest Docker CE versions and run a few scripts to get started. 
+
 ## Networking 
 
 Squid ACLs stop errant agent network access.
