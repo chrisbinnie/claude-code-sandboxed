@@ -30,6 +30,8 @@ systemctl restart docker
 grep dockremap /etc/subuid
 
 # Set ACL on working directory - change workspace directory path three times in repo (inc. twice below) where needed
+# 101000 = dockremap's first ID in /etc/subuid (printed above) + 1000 for the container's "agent" user
+# If yours doesn't start at 100000, change both 101000s below and re-run, e.g. 165536 + 1000 = 166536
 
 setfacl -R -m u:101000:rwX -m d:u:101000:rwX /home/chris/claude-projects/sandbox-tests
 
