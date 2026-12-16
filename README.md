@@ -4,7 +4,9 @@ Worried about an agent taking data off a laptop or server that it was not welcom
 
 By using a Squid proxy to protect the networking and some hardened Docker configuration wrapped around the Claude Code CLI to protect file access, you can maintain much more control. 
 
-My simple design uses two containers, one for Squid and one for the Claude Code app. Reuse the same approach for other Linux CLI-based apps. 
+My simple design uses two containers, one for Squid and one for the Claude Code app. Reuse the same approach for other Linux CLI-based apps.  
+
+Five minutes is all it takes to set up. A Debian and Ubuntu version is provided, a handful of minor tweaks should be all you need for other distributions.  
 
 ## Networking 
 
@@ -24,7 +26,7 @@ Install Docker Engine v28+ before proceeding with the instructions.
 
 Docker v28 or newer is needed for the isolated network functionality. This is an important security feature to stop Claude accessing network services on the host.  
 
-The fix is to use the Community Edition version of Docker or build it from source etc (not the older docker.io version in some package managers), e.g. for Debian installs use: https://docs.docker.com/engine/install/debian and for Fedora for example: https://docs.docker.com/engine/install/fedora.  
+The fix is to use the Community Edition version of Docker or build it from source etc (not the older docker.io version in some package managers), e.g. for Debian installs use: https://docs.docker.com/engine/install/debian.  
 
 If you really must, you can disable that feature when creating the Docker network. It's not recommended though. 
 
