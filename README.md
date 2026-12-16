@@ -32,6 +32,8 @@ The fix is to use the Community Edition version of Docker or build it from sourc
 
 If you really must, you can disable that feature when creating the Docker network. It's not recommended though. 
 
+Seperately, if Claude can't write to the "/workspace" directory, run "grep dockremap /etc/subuid". If the first number isn't 100000, see the comment in create-docker-env.sh.
+
 ## Maintenance and risk
 
 Keep your machine patched to avoid kernel bugs causing container escapes.
