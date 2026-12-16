@@ -52,6 +52,8 @@ Also, the auto-update for Claude is off and Docker caches the build. Run this co
 
 $ docker build --no-cache -t claude-cli claude-cli/  
 
+Update Squid occasionally too: run "docker pull ubuntu/squid", then "docker rm -f proxy", then start-squid.sh again from the top directory (ignore any "network already exists" errors).  
+
 Finally, if you have customised your Docker "daemon.json" file, the simple script tries to make a backup, but make one yourself before running it too and merge changes. 
 
 ## How to use
