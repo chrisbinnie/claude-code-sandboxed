@@ -6,7 +6,7 @@ By using a Squid proxy to protect the networking and some hardened Docker config
 
 My simple design uses two containers, one for Squid and one for the Claude Code app. Reuse the same approach for other Linux CLI-based apps.  
 
-Five minutes is all it takes to set up. A Debian and Ubuntu version is provided, a handful of minor tweaks should be all you need for other distributions.  
+Five minutes is all it takes to set up. A Ubuntu 26.04 version is provided, a handful of minor tweaks should be all you need for other distributions.  
 
 Just install one of the latest Docker CE versions and run a few scripts to get started. 
 
