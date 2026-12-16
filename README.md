@@ -58,8 +58,10 @@ And, keep secrets out of the workspace directory to stop a nefarious Anthropic k
 - Log in to Anthropic by copying the login code etc in the usual way.
 - Answer "Yes, trust this folder" for the "workspace/" directory and choose dark mode etc.
 - Prove network access is limited to ACLs by running test-squid.sh, read the comments. 
-- Try writing outside workspace directory. It shouldn't work at all. New files in workspace directory will have 101000 ownership or similar (anything non-root is fine). 
-- Enjoy a truly portable way of keeping control of your AI agents.
+- Try writing outside workspace directory. It shouldn't work at all. New files in the workspace directory will have 101000 ownership or similar (anything non-root is fine). Claude will know it's in an isolated container which is fine, point it at "/workspace" to save your files, which will appear in the normal user's home directory path that you configured, e.g.  
+$ ls -al /home/chris/claude-projects/sandbox-tests  
+-rw-rw-r--+ 1 101000 101000    0 Dec 13 14:41 emptyfile.txt
+- Finally, enjoy a truly portable way of keeping control of your AI agents.
 
 ## Post-initial set up usage
 
